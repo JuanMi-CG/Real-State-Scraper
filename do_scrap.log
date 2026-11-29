@@ -72254,3 +72254,355 @@ Stacktrace:
 Columns: [ref, price, url, inmobiliaria]
 Index: []
 2026-11-28 14:03:48,154 - scrap_logging - INFO - No new properties are available. Email won't be sent.
+2026-11-29 14:00:26,809 - scrap_logging - INFO - Initialized a fresh new_properties file at results/new_properties.pkl.
+2026-11-29 14:00:41,827 - scrap_logging - INFO - Entrando en la web: https://arxus.es/propiedades/?TipoOperacion=Venta&Precio2=50000&Tipo[]=Casas+o+chalets&Tipo[]=Pisos
+2026-11-29 14:00:46,684 - scrap_logging - INFO - HTML saved to axius/page_1.html.
+2026-11-29 14:00:46,744 - scrap_logging - INFO - Total Properties: 20
+2026-11-29 14:00:46,744 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-11-29 14:00:46,744 - scrap_logging - INFO - Scraping page 1/2...
+2026-11-29 14:00:46,744 - scrap_logging - INFO - Skipping download: axius/page_1.html already exists.
+2026-11-29 14:00:46,805 - scrap_logging - INFO - Number of items: 329
+2026-11-29 14:00:46,806 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-11-29 14:00:46,806 - scrap_logging - INFO - Scraping page 2/2...
+2026-11-29 14:00:49,144 - scrap_logging - INFO - Entrando en la web: https://arxus.es/propiedades/?TipoOperacion=Venta&Precio2=50000&Tipo[]=Casas+o+chalets&Tipo[]=Pisos&pagina=1
+2026-11-29 14:00:52,777 - scrap_logging - INFO - HTML saved to axius/page_2.html.
+2026-11-29 14:00:52,824 - scrap_logging - INFO - Number of items: 329
+2026-11-29 14:00:52,895 - scrap_logging - INFO -             ref  ... inmobiliaria
+0        743815  ...        axius
+1    LF00004246  ...    inmocasal
+2    LF00004305  ...    inmocasal
+3    LF00002743  ...    inmocasal
+4    LF00004352  ...    inmocasal
+..          ...  ...          ...
+324        3312  ...        axius
+325        193C  ...        axius
+326        135C  ...        axius
+327        137C  ...        axius
+328        153C  ...        axius
+
+[329 rows x 4 columns]
+2026-11-29 14:00:55,773 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:01:06,889 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 1: Message: 
+Stacktrace:
+#0 0x5c81f78c908a <unknown>
+#1 0x5c81f70bc935 <unknown>
+#2 0x5c81f70fddd1 <unknown>
+#3 0x5c81f70fdfc1 <unknown>
+#4 0x5c81f713c464 <unknown>
+#5 0x5c81f713aae3 <unknown>
+#6 0x5c81f713a3f1 <unknown>
+#7 0x5c81f70f4c27 <unknown>
+#8 0x5c81f70f3f3e <unknown>
+#9 0x5c81f70f4a11 <unknown>
+#10 0x5c81f788aa3c <unknown>
+#11 0x5c81f788927b <unknown>
+#12 0x5c81f7873f25 <unknown>
+#13 0x5c81f7889eaa <unknown>
+#14 0x5c81f785c3e9 <unknown>
+#15 0x5c81f78b2758 <unknown>
+#16 0x5c81f78b28f5 <unknown>
+#17 0x5c81f78c7922 <unknown>
+#18 0x74d0836abdeb <unknown>
+#19 0x74d08373f4dc <unknown>
+
+2026-11-29 14:01:09,536 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:01:20,392 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 2: Message: 
+Stacktrace:
+#0 0x5c81f78c908a <unknown>
+#1 0x5c81f70bc935 <unknown>
+#2 0x5c81f70fddd1 <unknown>
+#3 0x5c81f70fdfc1 <unknown>
+#4 0x5c81f713c464 <unknown>
+#5 0x5c81f713aae3 <unknown>
+#6 0x5c81f713a3f1 <unknown>
+#7 0x5c81f70f4c27 <unknown>
+#8 0x5c81f70f3f3e <unknown>
+#9 0x5c81f70f4a11 <unknown>
+#10 0x5c81f788aa3c <unknown>
+#11 0x5c81f788927b <unknown>
+#12 0x5c81f7873f25 <unknown>
+#13 0x5c81f7889eaa <unknown>
+#14 0x5c81f785c3e9 <unknown>
+#15 0x5c81f78b2758 <unknown>
+#16 0x5c81f78b28f5 <unknown>
+#17 0x5c81f78c7922 <unknown>
+#18 0x74d0836abdeb <unknown>
+#19 0x74d08373f4dc <unknown>
+
+2026-11-29 14:01:20,392 - scrap_logging - ERROR - Failed to save non-empty HTML content for https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 after 2 retries.
+2026-11-29 14:01:20,392 - scrap_logging - INFO - Error get_total_pages(). Exception: [Errno 2] No such file or directory: 'inmocasal/page_1.html'
+2026-11-29 14:01:20,392 - scrap_logging - INFO - Total Properties: 0
+2026-11-29 14:01:23,336 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:01:33,986 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 1: Message: 
+Stacktrace:
+#0 0x60e015fc408a <unknown>
+#1 0x60e0157b7935 <unknown>
+#2 0x60e0157f8dd1 <unknown>
+#3 0x60e0157f8fc1 <unknown>
+#4 0x60e015837464 <unknown>
+#5 0x60e015835ae3 <unknown>
+#6 0x60e0158353f1 <unknown>
+#7 0x60e0157efc27 <unknown>
+#8 0x60e0157eef3e <unknown>
+#9 0x60e0157efa11 <unknown>
+#10 0x60e015f85a3c <unknown>
+#11 0x60e015f8427b <unknown>
+#12 0x60e015f6ef25 <unknown>
+#13 0x60e015f84eaa <unknown>
+#14 0x60e015f573e9 <unknown>
+#15 0x60e015fad758 <unknown>
+#16 0x60e015fad8f5 <unknown>
+#17 0x60e015fc2922 <unknown>
+#18 0x7d0aa36abdeb <unknown>
+#19 0x7d0aa373f4dc <unknown>
+
+2026-11-29 14:01:38,038 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:01:48,451 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 2: Message: 
+Stacktrace:
+#0 0x60e015fc408a <unknown>
+#1 0x60e0157b7935 <unknown>
+#2 0x60e0157f8dd1 <unknown>
+#3 0x60e0157f8fc1 <unknown>
+#4 0x60e015837464 <unknown>
+#5 0x60e015835ae3 <unknown>
+#6 0x60e0158353f1 <unknown>
+#7 0x60e0157efc27 <unknown>
+#8 0x60e0157eef3e <unknown>
+#9 0x60e0157efa11 <unknown>
+#10 0x60e015f85a3c <unknown>
+#11 0x60e015f8427b <unknown>
+#12 0x60e015f6ef25 <unknown>
+#13 0x60e015f84eaa <unknown>
+#14 0x60e015f573e9 <unknown>
+#15 0x60e015fad758 <unknown>
+#16 0x60e015fad8f5 <unknown>
+#17 0x60e015fc2922 <unknown>
+#18 0x7d0aa36abdeb <unknown>
+#19 0x7d0aa373f4dc <unknown>
+
+2026-11-29 14:01:48,451 - scrap_logging - ERROR - Failed to save non-empty HTML content for https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 after 2 retries.
+2026-11-29 14:01:48,451 - scrap_logging - INFO - Error get_total_pages(). Exception: [Errno 2] No such file or directory: 'inmocasal/page_1.html'
+2026-11-29 14:01:48,451 - scrap_logging - INFO - Total Properties: 0
+2026-11-29 14:01:53,337 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:02:03,985 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 1: Message: 
+Stacktrace:
+#0 0x5a08a4f1108a <unknown>
+#1 0x5a08a4704935 <unknown>
+#2 0x5a08a4745dd1 <unknown>
+#3 0x5a08a4745fc1 <unknown>
+#4 0x5a08a4784464 <unknown>
+#5 0x5a08a4782ae3 <unknown>
+#6 0x5a08a47823f1 <unknown>
+#7 0x5a08a473cc27 <unknown>
+#8 0x5a08a473bf3e <unknown>
+#9 0x5a08a473ca11 <unknown>
+#10 0x5a08a4ed2a3c <unknown>
+#11 0x5a08a4ed127b <unknown>
+#12 0x5a08a4ebbf25 <unknown>
+#13 0x5a08a4ed1eaa <unknown>
+#14 0x5a08a4ea43e9 <unknown>
+#15 0x5a08a4efa758 <unknown>
+#16 0x5a08a4efa8f5 <unknown>
+#17 0x5a08a4f0f922 <unknown>
+#18 0x77d95c0abdeb <unknown>
+#19 0x77d95c13f4dc <unknown>
+
+2026-11-29 14:02:06,977 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:02:17,388 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 2: Message: 
+Stacktrace:
+#0 0x5a08a4f1108a <unknown>
+#1 0x5a08a4704935 <unknown>
+#2 0x5a08a4745dd1 <unknown>
+#3 0x5a08a4745fc1 <unknown>
+#4 0x5a08a4784464 <unknown>
+#5 0x5a08a4782ae3 <unknown>
+#6 0x5a08a47823f1 <unknown>
+#7 0x5a08a473cc27 <unknown>
+#8 0x5a08a473bf3e <unknown>
+#9 0x5a08a473ca11 <unknown>
+#10 0x5a08a4ed2a3c <unknown>
+#11 0x5a08a4ed127b <unknown>
+#12 0x5a08a4ebbf25 <unknown>
+#13 0x5a08a4ed1eaa <unknown>
+#14 0x5a08a4ea43e9 <unknown>
+#15 0x5a08a4efa758 <unknown>
+#16 0x5a08a4efa8f5 <unknown>
+#17 0x5a08a4f0f922 <unknown>
+#18 0x77d95c0abdeb <unknown>
+#19 0x77d95c13f4dc <unknown>
+
+2026-11-29 14:02:17,388 - scrap_logging - ERROR - Failed to save non-empty HTML content for https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1 after 2 retries.
+2026-11-29 14:02:17,389 - scrap_logging - INFO - Error get_total_pages(). Exception: [Errno 2] No such file or directory: 'inmocasal/page_1.html'
+2026-11-29 14:02:17,389 - scrap_logging - INFO - Total Properties: 0
+2026-11-29 14:02:20,573 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:02:31,223 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 1: Message: 
+Stacktrace:
+#0 0x5b061532c08a <unknown>
+#1 0x5b0614b1f935 <unknown>
+#2 0x5b0614b60dd1 <unknown>
+#3 0x5b0614b60fc1 <unknown>
+#4 0x5b0614b9f464 <unknown>
+#5 0x5b0614b9dae3 <unknown>
+#6 0x5b0614b9d3f1 <unknown>
+#7 0x5b0614b57c27 <unknown>
+#8 0x5b0614b56f3e <unknown>
+#9 0x5b0614b57a11 <unknown>
+#10 0x5b06152eda3c <unknown>
+#11 0x5b06152ec27b <unknown>
+#12 0x5b06152d6f25 <unknown>
+#13 0x5b06152eceaa <unknown>
+#14 0x5b06152bf3e9 <unknown>
+#15 0x5b0615315758 <unknown>
+#16 0x5b06153158f5 <unknown>
+#17 0x5b061532a922 <unknown>
+#18 0x706ad0cabdeb <unknown>
+#19 0x706ad0d3f4dc <unknown>
+
+2026-11-29 14:02:33,897 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:02:44,308 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 2: Message: 
+Stacktrace:
+#0 0x5b061532c08a <unknown>
+#1 0x5b0614b1f935 <unknown>
+#2 0x5b0614b60dd1 <unknown>
+#3 0x5b0614b60fc1 <unknown>
+#4 0x5b0614b9f464 <unknown>
+#5 0x5b0614b9dae3 <unknown>
+#6 0x5b0614b9d3f1 <unknown>
+#7 0x5b0614b57c27 <unknown>
+#8 0x5b0614b56f3e <unknown>
+#9 0x5b0614b57a11 <unknown>
+#10 0x5b06152eda3c <unknown>
+#11 0x5b06152ec27b <unknown>
+#12 0x5b06152d6f25 <unknown>
+#13 0x5b06152eceaa <unknown>
+#14 0x5b06152bf3e9 <unknown>
+#15 0x5b0615315758 <unknown>
+#16 0x5b06153158f5 <unknown>
+#17 0x5b061532a922 <unknown>
+#18 0x706ad0cabdeb <unknown>
+#19 0x706ad0d3f4dc <unknown>
+
+2026-11-29 14:02:44,308 - scrap_logging - ERROR - Failed to save non-empty HTML content for https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1 after 2 retries.
+2026-11-29 14:02:44,308 - scrap_logging - INFO - Error get_total_pages(). Exception: [Errno 2] No such file or directory: 'inmocasal/page_1.html'
+2026-11-29 14:02:44,308 - scrap_logging - INFO - Total Properties: 0
+2026-11-29 14:02:47,940 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:02:58,608 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 1: Message: 
+Stacktrace:
+#0 0x5b6c6255a08a <unknown>
+#1 0x5b6c61d4d935 <unknown>
+#2 0x5b6c61d8edd1 <unknown>
+#3 0x5b6c61d8efc1 <unknown>
+#4 0x5b6c61dcd464 <unknown>
+#5 0x5b6c61dcbae3 <unknown>
+#6 0x5b6c61dcb3f1 <unknown>
+#7 0x5b6c61d85c27 <unknown>
+#8 0x5b6c61d84f3e <unknown>
+#9 0x5b6c61d85a11 <unknown>
+#10 0x5b6c6251ba3c <unknown>
+#11 0x5b6c6251a27b <unknown>
+#12 0x5b6c62504f25 <unknown>
+#13 0x5b6c6251aeaa <unknown>
+#14 0x5b6c624ed3e9 <unknown>
+#15 0x5b6c62543758 <unknown>
+#16 0x5b6c625438f5 <unknown>
+#17 0x5b6c62558922 <unknown>
+#18 0x7449838abdeb <unknown>
+#19 0x74498393f4dc <unknown>
+
+2026-11-29 14:03:01,705 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:03:12,124 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 2: Message: 
+Stacktrace:
+#0 0x5b6c6255a08a <unknown>
+#1 0x5b6c61d4d935 <unknown>
+#2 0x5b6c61d8edd1 <unknown>
+#3 0x5b6c61d8efc1 <unknown>
+#4 0x5b6c61dcd464 <unknown>
+#5 0x5b6c61dcbae3 <unknown>
+#6 0x5b6c61dcb3f1 <unknown>
+#7 0x5b6c61d85c27 <unknown>
+#8 0x5b6c61d84f3e <unknown>
+#9 0x5b6c61d85a11 <unknown>
+#10 0x5b6c6251ba3c <unknown>
+#11 0x5b6c6251a27b <unknown>
+#12 0x5b6c62504f25 <unknown>
+#13 0x5b6c6251aeaa <unknown>
+#14 0x5b6c624ed3e9 <unknown>
+#15 0x5b6c62543758 <unknown>
+#16 0x5b6c625438f5 <unknown>
+#17 0x5b6c62558922 <unknown>
+#18 0x7449838abdeb <unknown>
+#19 0x74498393f4dc <unknown>
+
+2026-11-29 14:03:12,124 - scrap_logging - ERROR - Failed to save non-empty HTML content for https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1 after 2 retries.
+2026-11-29 14:03:12,124 - scrap_logging - INFO - Error get_total_pages(). Exception: [Errno 2] No such file or directory: 'inmocasal/page_1.html'
+2026-11-29 14:03:12,124 - scrap_logging - INFO - Total Properties: 0
+2026-11-29 14:03:17,170 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:03:27,822 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 1: Message: 
+Stacktrace:
+#0 0x5910a624008a <unknown>
+#1 0x5910a5a33935 <unknown>
+#2 0x5910a5a74dd1 <unknown>
+#3 0x5910a5a74fc1 <unknown>
+#4 0x5910a5ab3464 <unknown>
+#5 0x5910a5ab1ae3 <unknown>
+#6 0x5910a5ab13f1 <unknown>
+#7 0x5910a5a6bc27 <unknown>
+#8 0x5910a5a6af3e <unknown>
+#9 0x5910a5a6ba11 <unknown>
+#10 0x5910a6201a3c <unknown>
+#11 0x5910a620027b <unknown>
+#12 0x5910a61eaf25 <unknown>
+#13 0x5910a6200eaa <unknown>
+#14 0x5910a61d33e9 <unknown>
+#15 0x5910a6229758 <unknown>
+#16 0x5910a62298f5 <unknown>
+#17 0x5910a623e922 <unknown>
+#18 0x7a40872abdeb <unknown>
+#19 0x7a408733f4dc <unknown>
+
+2026-11-29 14:03:32,329 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-11-29 14:03:42,734 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 2: Message: 
+Stacktrace:
+#0 0x5910a624008a <unknown>
+#1 0x5910a5a33935 <unknown>
+#2 0x5910a5a74dd1 <unknown>
+#3 0x5910a5a74fc1 <unknown>
+#4 0x5910a5ab3464 <unknown>
+#5 0x5910a5ab1ae3 <unknown>
+#6 0x5910a5ab13f1 <unknown>
+#7 0x5910a5a6bc27 <unknown>
+#8 0x5910a5a6af3e <unknown>
+#9 0x5910a5a6ba11 <unknown>
+#10 0x5910a6201a3c <unknown>
+#11 0x5910a620027b <unknown>
+#12 0x5910a61eaf25 <unknown>
+#13 0x5910a6200eaa <unknown>
+#14 0x5910a61d33e9 <unknown>
+#15 0x5910a6229758 <unknown>
+#16 0x5910a62298f5 <unknown>
+#17 0x5910a623e922 <unknown>
+#18 0x7a40872abdeb <unknown>
+#19 0x7a408733f4dc <unknown>
+
+2026-11-29 14:03:42,734 - scrap_logging - ERROR - Failed to save non-empty HTML content for https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=5&precioMin=0&precioMax=75000&ordenar=1&pagina=1 after 2 retries.
+2026-11-29 14:03:42,734 - scrap_logging - INFO - Error get_total_pages(). Exception: [Errno 2] No such file or directory: 'inmocasal/page_1.html'
+2026-11-29 14:03:42,734 - scrap_logging - INFO - Total Properties: 0
+2026-11-29 14:03:42,806 - scrap_logging - INFO -             ref  ... inmobiliaria
+0        743815  ...        axius
+1    LF00004246  ...    inmocasal
+2    LF00004305  ...    inmocasal
+3    LF00002743  ...    inmocasal
+4    LF00004352  ...    inmocasal
+..          ...  ...          ...
+324        3312  ...        axius
+325        193C  ...        axius
+326        135C  ...        axius
+327        137C  ...        axius
+328        153C  ...        axius
+
+[329 rows x 4 columns]
+2026-11-29 14:03:42,812 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-11-29 14:03:42,813 - scrap_logging - INFO - Empty DataFrame
+Columns: [ref, price, url, inmobiliaria]
+Index: []
+2026-11-29 14:03:42,813 - scrap_logging - INFO - No new properties are available. Email won't be sent.
