@@ -76683,3 +76683,181 @@ Stacktrace:
 Columns: [ref, price, url, inmobiliaria]
 Index: []
 2026-12-21 14:02:06,136 - scrap_logging - INFO - No new properties are available. Email won't be sent.
+2026-12-22 14:00:40,441 - scrap_logging - INFO - Initialized a fresh new_properties file at results/new_properties.pkl.
+2026-12-22 14:00:46,167 - scrap_logging - INFO - Entrando en la web: https://arxus.es/propiedades/?TipoOperacion=Venta&Precio2=50000&Tipo[]=Casas+o+chalets&Tipo[]=Pisos
+2026-12-22 14:00:51,750 - scrap_logging - INFO - HTML saved to axius/page_1.html.
+2026-12-22 14:00:51,840 - scrap_logging - INFO - Total Properties: 18
+2026-12-22 14:00:51,841 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-12-22 14:00:51,841 - scrap_logging - INFO - Scraping page 1/2...
+2026-12-22 14:00:51,841 - scrap_logging - INFO - Skipping download: axius/page_1.html already exists.
+2026-12-22 14:00:51,936 - scrap_logging - INFO - Number of items: 331
+2026-12-22 14:00:51,936 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-12-22 14:00:51,936 - scrap_logging - INFO - Scraping page 2/2...
+2026-12-22 14:00:56,853 - scrap_logging - INFO - Entrando en la web: https://arxus.es/propiedades/?TipoOperacion=Venta&Precio2=50000&Tipo[]=Casas+o+chalets&Tipo[]=Pisos&pagina=1
+2026-12-22 14:01:02,125 - scrap_logging - INFO - HTML saved to axius/page_2.html.
+2026-12-22 14:01:02,185 - scrap_logging - INFO - Number of items: 331
+2026-12-22 14:01:02,256 - scrap_logging - INFO -             ref  ... inmobiliaria
+0        743815  ...        axius
+1    LF00004246  ...    inmocasal
+2    LF00004305  ...    inmocasal
+3    LF00002743  ...    inmocasal
+4    LF00004352  ...    inmocasal
+..          ...  ...          ...
+326        3312  ...        axius
+327        193C  ...        axius
+328        135C  ...        axius
+329        137C  ...        axius
+330        153C  ...        axius
+
+[331 rows x 4 columns]
+2026-12-22 14:01:05,683 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-12-22 14:01:18,518 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 1: Message: 
+Stacktrace:
+#0 0x55eb6b436eaa <unknown>
+#1 0x55eb6ac7ab15 <unknown>
+#2 0x55eb6acbd141 <unknown>
+#3 0x55eb6acbd341 <unknown>
+#4 0x55eb6acfa474 <unknown>
+#5 0x55eb6acf8ae3 <unknown>
+#6 0x55eb6acf82f9 <unknown>
+#7 0x55eb6acb3ec7 <unknown>
+#8 0x55eb6acb31df <unknown>
+#9 0x55eb6acb3cb1 <unknown>
+#10 0x55eb6b3f147c <unknown>
+#11 0x55eb6b3f95fb <unknown>
+#12 0x55eb6b3e2968 <unknown>
+#13 0x55eb6b3fa22e <unknown>
+#14 0x55eb6b3ca8e9 <unknown>
+#15 0x55eb6b421758 <unknown>
+#16 0x55eb6b4218f9 <unknown>
+#17 0x55eb6b43553e <unknown>
+#18 0x7f6b93eabf2b <unknown>
+#19 0x7f6b93f3f65c <unknown>
+
+2026-12-22 14:01:22,561 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-12-22 14:01:34,342 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 2: Message: 
+Stacktrace:
+#0 0x55eb6b436eaa <unknown>
+#1 0x55eb6ac7ab15 <unknown>
+#2 0x55eb6acbd141 <unknown>
+#3 0x55eb6acbd341 <unknown>
+#4 0x55eb6acfa474 <unknown>
+#5 0x55eb6acf8ae3 <unknown>
+#6 0x55eb6acf82f9 <unknown>
+#7 0x55eb6acb3ec7 <unknown>
+#8 0x55eb6acb31df <unknown>
+#9 0x55eb6acb3cb1 <unknown>
+#10 0x55eb6b3f147c <unknown>
+#11 0x55eb6b3f95fb <unknown>
+#12 0x55eb6b3e2968 <unknown>
+#13 0x55eb6b3fa22e <unknown>
+#14 0x55eb6b3ca8e9 <unknown>
+#15 0x55eb6b421758 <unknown>
+#16 0x55eb6b4218f9 <unknown>
+#17 0x55eb6b43553e <unknown>
+#18 0x7f6b93eabf2b <unknown>
+#19 0x7f6b93f3f65c <unknown>
+
+2026-12-22 14:01:34,342 - scrap_logging - ERROR - Failed to save non-empty HTML content for https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 after 2 retries.
+2026-12-22 14:01:34,343 - scrap_logging - INFO - Error get_total_pages(). Exception: [Errno 2] No such file or directory: 'inmocasal/page_1.html'
+2026-12-22 14:01:34,343 - scrap_logging - INFO - Total Properties: 0
+2026-12-22 14:01:38,773 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-12-22 14:01:51,375 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 1: Message: 
+Stacktrace:
+#0 0x558c90a80eaa <unknown>
+#1 0x558c902c4b15 <unknown>
+#2 0x558c90307141 <unknown>
+#3 0x558c90307341 <unknown>
+#4 0x558c90344474 <unknown>
+#5 0x558c90342ae3 <unknown>
+#6 0x558c903422f9 <unknown>
+#7 0x558c902fdec7 <unknown>
+#8 0x558c902fd1df <unknown>
+#9 0x558c902fdcb1 <unknown>
+#10 0x558c90a3b47c <unknown>
+#11 0x558c90a435fb <unknown>
+#12 0x558c90a2c968 <unknown>
+#13 0x558c90a4422e <unknown>
+#14 0x558c90a148e9 <unknown>
+#15 0x558c90a6b758 <unknown>
+#16 0x558c90a6b8f9 <unknown>
+#17 0x558c90a7f53e <unknown>
+#18 0x7ffb764abf2b <unknown>
+#19 0x7ffb7653f65c <unknown>
+
+2026-12-22 14:01:54,563 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-12-22 14:02:06,294 - scrap_logging - ERROR - Error accessing https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 on attempt 2: Message: 
+Stacktrace:
+#0 0x558c90a80eaa <unknown>
+#1 0x558c902c4b15 <unknown>
+#2 0x558c90307141 <unknown>
+#3 0x558c90307341 <unknown>
+#4 0x558c90344474 <unknown>
+#5 0x558c90342ae3 <unknown>
+#6 0x558c903422f9 <unknown>
+#7 0x558c902fdec7 <unknown>
+#8 0x558c902fd1df <unknown>
+#9 0x558c902fdcb1 <unknown>
+#10 0x558c90a3b47c <unknown>
+#11 0x558c90a435fb <unknown>
+#12 0x558c90a2c968 <unknown>
+#13 0x558c90a4422e <unknown>
+#14 0x558c90a148e9 <unknown>
+#15 0x558c90a6b758 <unknown>
+#16 0x558c90a6b8f9 <unknown>
+#17 0x558c90a7f53e <unknown>
+#18 0x7ffb764abf2b <unknown>
+#19 0x7ffb7653f65c <unknown>
+
+2026-12-22 14:02:06,295 - scrap_logging - ERROR - Failed to save non-empty HTML content for https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=6&area=3&precioMin=0&precioMax=75000&ordenar=1&pagina=1 after 2 retries.
+2026-12-22 14:02:06,295 - scrap_logging - INFO - Error get_total_pages(). Exception: [Errno 2] No such file or directory: 'inmocasal/page_1.html'
+2026-12-22 14:02:06,295 - scrap_logging - INFO - Total Properties: 0
+2026-12-22 14:02:08,928 - scrap_logging - INFO - Entrando en la web: https://www.inmocasal.es/busqueda-avanzada/?gestion=comprar&propiedad=2&area=4&precioMin=0&precioMax=75000&ordenar=1&pagina=1
+2026-12-22 14:02:11,944 - scrap_logging - INFO - HTML saved to inmocasal/page_1.html.
+2026-12-22 14:02:12,035 - scrap_logging - INFO - Número de páginas: 1
+2026-12-22 14:02:12,035 - scrap_logging - INFO - Total Properties: 1
+2026-12-22 14:02:12,035 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-12-22 14:02:12,035 - scrap_logging - INFO - Scraping page 1/1...
+2026-12-22 14:02:12,035 - scrap_logging - INFO - Skipping download: inmocasal/page_1.html already exists.
+2026-12-22 14:02:12,132 - scrap_logging - INFO - Number of items: 331
+2026-12-22 14:02:12,536 - scrap_logging - INFO - Skipping download: inmocasal/page_1.html already exists.
+2026-12-22 14:02:12,626 - scrap_logging - INFO - Número de páginas: 1
+2026-12-22 14:02:12,627 - scrap_logging - INFO - Total Properties: 1
+2026-12-22 14:02:12,627 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-12-22 14:02:12,627 - scrap_logging - INFO - Scraping page 1/1...
+2026-12-22 14:02:12,627 - scrap_logging - INFO - Skipping download: inmocasal/page_1.html already exists.
+2026-12-22 14:02:12,695 - scrap_logging - INFO - Number of items: 331
+2026-12-22 14:02:13,101 - scrap_logging - INFO - Skipping download: inmocasal/page_1.html already exists.
+2026-12-22 14:02:13,192 - scrap_logging - INFO - Número de páginas: 1
+2026-12-22 14:02:13,192 - scrap_logging - INFO - Total Properties: 1
+2026-12-22 14:02:13,192 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-12-22 14:02:13,192 - scrap_logging - INFO - Scraping page 1/1...
+2026-12-22 14:02:13,193 - scrap_logging - INFO - Skipping download: inmocasal/page_1.html already exists.
+2026-12-22 14:02:13,260 - scrap_logging - INFO - Number of items: 331
+2026-12-22 14:02:13,666 - scrap_logging - INFO - Skipping download: inmocasal/page_1.html already exists.
+2026-12-22 14:02:13,746 - scrap_logging - INFO - Número de páginas: 1
+2026-12-22 14:02:13,746 - scrap_logging - INFO - Total Properties: 1
+2026-12-22 14:02:13,747 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-12-22 14:02:13,747 - scrap_logging - INFO - Scraping page 1/1...
+2026-12-22 14:02:13,747 - scrap_logging - INFO - Skipping download: inmocasal/page_1.html already exists.
+2026-12-22 14:02:13,813 - scrap_logging - INFO - Number of items: 331
+2026-12-22 14:02:13,874 - scrap_logging - INFO -             ref  ... inmobiliaria
+0        743815  ...        axius
+1    LF00004246  ...    inmocasal
+2    LF00004305  ...    inmocasal
+3    LF00002743  ...    inmocasal
+4    LF00004352  ...    inmocasal
+..          ...  ...          ...
+326  MR00002224  ...    inmocasal
+327  MR00002216  ...    inmocasal
+328  MR00002236  ...    inmocasal
+329  AV00002807  ...    inmocasal
+330  MI00004405  ...    inmocasal
+
+[331 rows x 4 columns]
+2026-12-22 14:02:13,884 - scrap_logging - INFO - ----------------------------------------------------------------------------------------------------
+2026-12-22 14:02:13,884 - scrap_logging - INFO - Empty DataFrame
+Columns: [ref, price, url, inmobiliaria]
+Index: []
+2026-12-22 14:02:14,970 - scrap_logging - INFO - Correo enviado con éxito
+2026-12-22 14:02:14,970 - scrap_logging - INFO - The file results/last_sent_email.txt has been updated with the current date: 22/12/2026
